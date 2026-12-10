@@ -1,33 +1,34 @@
 [
   {
     "source": "aihot",
-    "fetchedAt": "2026-12-09T16:18:34.871Z",
+    "fetchedAt": "2026-12-10T17:56:08.203Z",
     "itemCount": 0,
     "errors": [
-      "GET https://aihot.virxact.com/api/public/items?mode=selected&since=2026-12-08T16%3A18%3A30.353Z&take=100 failed: HTTP 404 {\"type\":\"/problems/not-found\",\"title\":\"Not found\",\"status\":404,\"detail\":\"/api/public/items 已于 2026 年 10 月 31 日（北京时间）停止服务；请改用 https://aihot.news/api/v1/items。take 改为 limit；since 改用覆盖 window 后按 publishe"
+      "GET https://aihot.virxact.com/api/public/items?mode=selected&since=2026-12-09T17%3A56%3A05.893Z&take=100 failed: HTTP 404 {\"type\":\"/problems/not-found\",\"title\":\"Not found\",\"status\":404,\"detail\":\"/api/public/items 已于 2026 年 10 月 31 日（北京时间）停止服务；请改用 https://aihot.news/api/v1/items。take 改为 limit；since 改用覆盖 window 后按 publishe"
     ]
   },
   {
     "source": "product_hunt",
-    "fetchedAt": "2026-12-09T16:18:35.136Z",
-    "sourceGeneratedAt": "2026-12-08",
+    "fetchedAt": "2026-12-10T17:56:08.540Z",
+    "sourceGeneratedAt": "2026-12-09",
     "itemCount": 10,
     "errors": []
   },
   {
     "source": "github_trending",
-    "fetchedAt": "2026-12-09T16:18:35.375Z",
+    "fetchedAt": "2026-12-10T17:56:08.715Z",
     "itemCount": 17,
     "errors": []
   },
   {
     "source": "builder_feeds",
-    "fetchedAt": "2026-12-09T16:18:51.907Z",
-    "itemCount": 51,
+    "fetchedAt": "2026-12-10T17:56:16.034Z",
+    "itemCount": 43,
     "errors": [
       "Anthropic News: HTTP 503",
       "Gary Marcus: HTTP 403",
-      "Gwern: HTTP 403"
+      "Gwern: HTTP 403",
+      "Hacker News AI: HTTP 502"
     ]
   }
 ]
