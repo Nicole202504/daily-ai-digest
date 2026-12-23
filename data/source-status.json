@@ -1,31 +1,31 @@
 [
   {
     "source": "aihot",
-    "fetchedAt": "2026-12-22T10:55:42.135Z",
+    "fetchedAt": "2026-12-23T09:46:17.944Z",
     "itemCount": 0,
     "errors": [
-      "Fetch timed out after 10000ms"
+      "GET https://aihot.virxact.com/api/public/items?mode=selected&since=2026-12-22T09%3A46%3A09.677Z&take=100 failed: HTTP 404 {\"type\":\"/problems/not-found\",\"title\":\"Not found\",\"status\":404,\"detail\":\"/api/public/items 已于 2026 年 10 月 31 日（北京时间）停止服务；请改用 https://aihot.news/api/v1/items。take 改为 limit；since 改用覆盖 window 后按 publishe"
     ]
   },
   {
     "source": "product_hunt",
-    "fetchedAt": "2026-12-22T10:55:42.356Z",
-    "sourceGeneratedAt": "2026-12-21",
+    "fetchedAt": "2026-12-23T09:46:18.347Z",
+    "sourceGeneratedAt": "2026-12-22",
     "itemCount": 10,
     "errors": []
   },
   {
     "source": "github_trending",
-    "fetchedAt": "2026-12-22T10:55:42.541Z",
-    "itemCount": 18,
+    "fetchedAt": "2026-12-23T09:46:18.466Z",
+    "itemCount": 17,
     "errors": []
   },
   {
     "source": "builder_feeds",
-    "fetchedAt": "2026-12-22T10:55:52.793Z",
-    "itemCount": 47,
+    "fetchedAt": "2026-12-23T09:46:35.967Z",
+    "itemCount": 55,
     "errors": [
-      "Anthropic News: HTTP 503",
+      "Anthropic News: This operation was aborted",
       "Gary Marcus: HTTP 403",
       "Gwern: HTTP 403"
     ]
