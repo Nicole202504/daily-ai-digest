@@ -1,7 +1,7 @@
 [
   {
     "source": "aihot",
-    "fetchedAt": "2026-12-28T11:07:14.894Z",
+    "fetchedAt": "2026-12-29T10:42:29.206Z",
     "itemCount": 0,
     "errors": [
       "fetch failed"
@@ -9,25 +9,26 @@
   },
   {
     "source": "product_hunt",
-    "fetchedAt": "2026-12-28T11:07:15.230Z",
-    "sourceGeneratedAt": "2026-12-27",
+    "fetchedAt": "2026-12-29T10:42:29.616Z",
+    "sourceGeneratedAt": "2026-12-28",
     "itemCount": 10,
     "errors": []
   },
   {
     "source": "github_trending",
-    "fetchedAt": "2026-12-28T11:07:15.344Z",
+    "fetchedAt": "2026-12-29T10:42:29.741Z",
     "itemCount": 20,
     "errors": []
   },
   {
     "source": "builder_feeds",
-    "fetchedAt": "2026-12-28T11:07:44.142Z",
-    "itemCount": 11,
+    "fetchedAt": "2026-12-29T10:42:57.143Z",
+    "itemCount": 12,
     "errors": [
-      "Anthropic News: HTTP 503",
-      "Hacker News AI: HTTP 502",
-      "HuggingFace Papers: This operation was aborted"
+      "Anthropic News: This operation was aborted",
+      "Gary Marcus: HTTP 403",
+      "Gwern: HTTP 403",
+      "Hacker News AI: fetch failed"
     ]
   }
 ]
